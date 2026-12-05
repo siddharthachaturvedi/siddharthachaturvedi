@@ -1,7 +1,5 @@
 # Siddhartha Chaturvedi 
-## CS STUDENT AT BITS PILANI, EX-DIRECTOR OF PRODUCT @ MICROSOFT, BUILDING MCP SYSTEMS WHEN NOT DOING ASSIGNMENTS
-
-> **Former Microsoft Director pioneering post-agentic systems for scientific discovery**
+> **CS Student @ BITS Pilani, Ex-Director of Product @ Microsoft, Building MCP Systems @ Atlassian when not doing assignments**
 
 [![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit-blue?style=for-the-badge)](https://siddharthachaturvedi.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/siddharth)
