@@ -1,4 +1,5 @@
-# Siddhartha Chaturvedi • Strategic AI Visionary
+# Siddhartha Chaturvedi 
+## CS STUDENT AT BITS PILANI, EX-DIRECTOR OF PRODUCT @ MICROSOFT, BUILDING MCP SYSTEMS WHEN NOT DOING ASSIGNMENTS
 
 > **Former Microsoft Director pioneering post-agentic systems for scientific discovery**
 
