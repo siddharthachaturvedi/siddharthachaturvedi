@@ -1,81 +1,14 @@
-# Siddhartha Chaturvedi 
-> **CS Student @ BITS Pilani, Ex-Director of Product @ Microsoft, Building MCP Systems @ Atlassian when not doing assignments**
+# Hi, I'm Sid
 
-[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit-blue?style=for-the-badge)](https://siddharthachaturvedi.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/siddharth)
+I've shipped $100M ARR products. What scares me these days? Checking my assignment marks at BITS Pilani.
 
----
+Sixteen years after my first bachelor's, I'm back for a second one in computer science. Three years, yep. This time I'm paying attention to what I'm learning. The first time around, I was mostly trying to find my way from the hostel to class. I kept getting lost ;)
 
-## 🎯 **About**
+I used to work on product at Microsoft, including a project called Premonition that used mosquitoes to look for signs of disease. These days I build MCP tools at Atlassian. I'm still interested in how we find evidence for diseases that get too little research. That's the question behind my BITS project, VeriScience.
 
-**Siddhartha Chaturvedi** is a strategic AI visionary and founder currently building the next generation of scientific discovery platforms. As former Director of Product Management at Microsoft Strategic Missions & Technologies, he led AI innovations that touched millions of lives through federal deployments, healthcare breakthroughs, and responsible technology development.
+## Two things you can try
 
-### Current Focus
+- [Booth](https://prodteq.github.io/booth/) lets your friends scan a QR code and add songs to the queue from their phones. You get two decks and, crucially, you get to keep your laptop. [Code](https://github.com/prodteq/booth)
+- [My favourite prompts](https://github.com/siddharthachaturvedi/prompts) include one for picking which feature to build and one for figuring out how a project might go wrong. Take whichever one helps.
 
-- **Post-agentic systems** for under-represented diseases
-- Building beyond today's Human-AI augmentation toward tomorrow's research acceleration
-- Transforming what-if moments into what's-next realities
-
----
-
-## 🏆 **Recognition & Achievements**
-
-### **Fast Company's World Changing Idea 2021**
-
-**Microsoft Premonition** - Biothreat detection platform securing multi-million government contracts
-
-### **Research Innovation**
-
-**Biomedical Search Platform** - Advanced search transforming how scientists discover and connect knowledge
-
----
-
-## 🔬 **Current Investigations**
-
-### **Post-Agentic AI Systems**
-
-Next-generation scientific computing platforms that transcend current agent limitations
-
-### **Scientific Knowledge Graphs**
-
-Reimagining how research connections are discovered and accelerated
-
-### **Public-Private Innovation**
-
-Healthcare and government partnerships through responsible AI governance
-
----
-
-## 💼 **Advisory & Investment**
-
-- **Limited Partner** • rpv (DeepTech VC)
-- **Advisor** • Loyal VC
-- Available for strategic engagements
-
----
-
-## 🌐 **Currently Available For**
-
-- **Strategic Advisory**
-- **Keynote Speaking**
-- **Board Positions**
-
-Based between US, UK & Asia • Available for global engagements
-
----
-
-## 📞 **Connect**
-
-### **Professional Networks**
-
-- **LinkedIn**: [/in/siddharth](https://linkedin.com/in/siddharth)
-
-### **Philosophy**
-
-> *"Strategy without execution is hallucination. Execution without strategy is chaos."*
->
-> — Overheard at INSEAD
-
----
-
-Last updated: July 2025
+I write at [sidc.ai](https://sidc.ai).
