@@ -1,7 +1,7 @@
 # Hi, I'm Sid
 
-[![Visit sidc.ai](https://img.shields.io/badge/Website-sidc.ai-24543D?style=for-the-badge)](https://sidc.ai)
-[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/siddharth)
+[![sidc.ai](https://img.shields.io/badge/sidc.ai-24543D?style=for-the-badge)](https://sidc.ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/siddharth)
 
 I've shipped $100M ARR products. What scares me these days? Checking my assignment marks at BITS Pilani.
 
@@ -13,25 +13,27 @@ At Microsoft I worked on **Premonition**. The mosquito had already taken the blo
 
 Things I build between assignments. One of these *is* the assignment.
 
-### Booth
+### Booth · A DJ booth for house parties
 
 **Abhinav created Booth. I’m merely extending it.** I miss that bit of open source. You liked what someone had built, so you pitched in. Somewhere along the way we all started building our own version of the same SaaS. In Booth, your friends scan a QR code to queue songs. I worked on the host controls so you can let the queue run or take over the two decks yourself. [Try Booth](https://prodteq.github.io/booth/) · [Code](https://github.com/prodteq/booth)
 
 <img src="assets/portfolio/booth.png" width="640" alt="Booth’s two-deck mixer with a song ready on deck A and guest requests in the queue">
 
-### VeriScience
+<a name="veriscience"></a>
+
+### VeriScience · Can we trust this AI answer?
 
 I built a startup. Somehow my final-year submission is harder. For BITS Pilani, I built a prototype to see how fairly we could compare four ways of answering the same question about endometriosis. The demo hides which method produced each answer and uses synthetic data to walk through the review. I wrote the questions and built the backend and architecture. Vibe and Codex generated the UI. [Walk through a synthetic review](assets/portfolio/study-walkthrough.md) · [VeriScience](https://veriscience.ai)
 
 <img src="assets/portfolio/veriscience.png" width="640" alt="VeriScience’s BITS Pilani study overview showing the steps in a blinded review">
 
-### WriteByte
+### WriteByte · Who wrote which sentence?
 
 We’re building WriteByte for people who write with AI and want to show how a piece came together. Open a draft and you can see what the writer contributed and where a model helped. Here’s what that looks like just before publishing. [WriteByte](https://writebyte.org)
 
 <img src="assets/portfolio/writebyte.png" width="600" alt="WriteByte preview of On Writing With Machines, with a contribution bar for the writer and two models">
 
-### Astral Journey
+### Astral Journey · A birth chart on your phone
 
 I built a Vedic astrology app for iPhone and iPad. It works out your birth chart on your device. The whole pitch was local AI, no web server. Apple rejected the app and asked me to build a web server. Sigh. Anyway, here’s what runs on the phone. [Astral Journey](https://sidc.ai/astral/)
 
