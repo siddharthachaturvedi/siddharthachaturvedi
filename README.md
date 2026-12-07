@@ -18,7 +18,7 @@ Things I build between assignments. One of these *is* the assignment.
 
 ### VeriScience
 
-I built a startup. Somehow my final-year submission is harder. For BITS Pilani, I built a prototype to see how fairly we could compare four ways of answering the same question about endometriosis. The demo hides which method produced each answer and uses synthetic data to walk through the review. I wrote the questions and built the backend and architecture. Vibe and Codex generated the UI. [Walk through a synthetic review over breakfast](assets/portfolio/study-walkthrough.md) · [VeriScience](https://veriscience.ai)
+I built a startup. Somehow my final-year submission is harder. For BITS Pilani, I built a prototype to see how fairly we could compare four ways of answering the same question about endometriosis. The demo hides which method produced each answer and uses synthetic data to walk through the review. I wrote the questions and built the backend and architecture. Vibe and Codex generated the UI. [Walk through a synthetic review](assets/portfolio/study-walkthrough.md) · [VeriScience](https://veriscience.ai)
 
 <img src="assets/portfolio/veriscience.png" width="640" alt="VeriScience’s BITS Pilani study overview showing the steps in a blinded review">
 
