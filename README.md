@@ -4,7 +4,7 @@ I've shipped $100M ARR products. What scares me these days? Checking my assignme
 
 Sixteen years after my first bachelor's, I'm back for a second one in computer science. Three years, yep. This time I'm focused on learning. Last time I was mostly trying to find my way from the hostel to class. I kept getting lost ;)
 
-At Microsoft I worked on **Premonition**. The idea was that a mosquito had already taken a blood sample. Could we use it to find out which diseases were circulating nearby? The project won **General Excellence** at Fast Company’s 2021 World Changing Ideas Awards. These days I build MCP tools at Atlassian. [Fast Company’s story on Premonition](https://www.fastcompany.com/90623013/this-machine-monitors-mosquitoes-to-find-and-stop-pandemics-before-they-start)
+At Microsoft I worked on **Premonition**. The idea was that a mosquito had already taken a blood sample. Could we use it to find out which diseases were circulating nearby? Our team’s work on Premonition won **General Excellence** at Fast Company’s 2021 World Changing Ideas Awards. These days I build MCP tools at Atlassian. [Fast Company’s story on Premonition](https://www.fastcompany.com/90623013/this-machine-monitors-mosquitoes-to-find-and-stop-pandemics-before-they-start)
 
 ## Portfolio
 
