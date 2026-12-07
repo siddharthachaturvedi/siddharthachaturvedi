@@ -1,5 +1,8 @@
 # Hi, I'm Sid
 
+[![Visit sidc.ai](https://img.shields.io/badge/Website-sidc.ai-24543D?style=for-the-badge)](https://sidc.ai)
+[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/siddharth)
+
 I've shipped $100M ARR products. What scares me these days? Checking my assignment marks at BITS Pilani.
 
 Sixteen years after my first bachelor's, I'm back for a second one in computer science. Three years, yep. This time I'm focused on learning. Last time I was mostly trying to find my way from the hostel to class. I kept getting lost ;)
